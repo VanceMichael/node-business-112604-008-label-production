@@ -1,0 +1,105 @@
+{
+  "synthetic": true,
+  "records": [
+    {
+      "recordId": "synthetic-01",
+      "kind": "layoutApproval",
+      "payload": {
+        "layout": "layout-old",
+        "reviewer": "quality-a"
+      }
+    },
+    {
+      "recordId": "synthetic-02",
+      "kind": "layoutApproval",
+      "payload": {
+        "layout": "layout-new",
+        "reviewer": "quality-b"
+      }
+    },
+    {
+      "recordId": "synthetic-03",
+      "kind": "productionUse",
+      "payload": {
+        "batch": "batch-a",
+        "roll": "roll-1",
+        "from": 1,
+        "through": 40
+      }
+    },
+    {
+      "recordId": "synthetic-04",
+      "kind": "productionUse",
+      "payload": {
+        "batch": "batch-a",
+        "roll": "roll-2",
+        "from": 41,
+        "through": 80
+      }
+    },
+    {
+      "recordId": "synthetic-05",
+      "kind": "productionUse",
+      "payload": {
+        "batch": "batch-b",
+        "roll": "roll-1",
+        "from": 1,
+        "through": 60
+      }
+    },
+    {
+      "recordId": "synthetic-06",
+      "kind": "pack",
+      "payload": {
+        "boxId": "box-1",
+        "batch": "batch-a",
+        "from": 31,
+        "through": 50
+      }
+    },
+    {
+      "recordId": "synthetic-07",
+      "kind": "ship",
+      "payload": {
+        "boxId": "box-1",
+        "customer": "customer-a"
+      }
+    },
+    {
+      "recordId": "synthetic-08",
+      "kind": "productionCorrection",
+      "payload": {
+        "batch": "batch-a",
+        "revision": 2,
+        "uses": [
+          {
+            "roll": "roll-1",
+            "from": 1,
+            "through": 45
+          },
+          {
+            "roll": "roll-2",
+            "from": 46,
+            "through": 80
+          }
+        ]
+      }
+    },
+    {
+      "recordId": "synthetic-09",
+      "kind": "layoutSuspend",
+      "payload": {
+        "layout": "layout-old",
+        "reason": "日期标注位置复核"
+      }
+    },
+    {
+      "recordId": "synthetic-10",
+      "kind": "reworkRequest",
+      "payload": {
+        "boxId": "box-2",
+        "newRoll": "roll-2"
+      }
+    }
+  ]
+}

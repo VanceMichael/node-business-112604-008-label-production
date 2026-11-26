@@ -1,0 +1,14 @@
+{
+  "name": "客户处置确认端",
+  "operations": [
+    "notice",
+    "disposition"
+  ],
+  "identity_fields": [
+    "requestId",
+    "customerId",
+    "noticeId",
+    "boxIds"
+  ],
+  "facts": "notice 回传 receiptId，只表示客户收到指定箱范围的信息；disposition 回传逐箱已隔离/已售出/待核实事实，不能替代生产放行或仓库实收。"
+}

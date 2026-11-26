@@ -1,0 +1,65 @@
+{
+  "synthetic": true,
+  "products": [
+    {
+      "id": "drink-a",
+      "shelfLifeMonths": 9,
+      "packageAreaCm2": 50
+    }
+  ],
+  "layouts": [
+    {
+      "id": "layout-old",
+      "product": "drink-a",
+      "dateMeaning": "production",
+      "position": "neck"
+    },
+    {
+      "id": "layout-new",
+      "product": "drink-a",
+      "dateMeaning": "expiry",
+      "position": "neck"
+    }
+  ],
+  "rolls": [
+    {
+      "id": "roll-1",
+      "layout": "layout-old",
+      "labels": 100
+    },
+    {
+      "id": "roll-2",
+      "layout": "layout-new",
+      "labels": 100
+    }
+  ],
+  "production": [
+    {
+      "id": "batch-a",
+      "product": "drink-a",
+      "producedOn": "2026-11-20",
+      "units": 80
+    },
+    {
+      "id": "batch-b",
+      "product": "drink-a",
+      "producedOn": "2026-11-21",
+      "units": 60
+    }
+  ],
+  "customers": [
+    {
+      "id": "customer-a",
+      "acceptedLayouts": [
+        "layout-old",
+        "layout-new"
+      ]
+    },
+    {
+      "id": "customer-b",
+      "acceptedLayouts": [
+        "layout-new"
+      ]
+    }
+  ]
+}
